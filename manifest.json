@@ -1,0 +1,9 @@
+{
+  "name": "iDROP AR Layer 1",
+  "short_name": "iDROP AR",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#7c3aed",
+  "description": "iDROP AR Layer 1 by Billy Fouts. Camera/canvas AR markers with WebXR check. No Studio changes."
+}
